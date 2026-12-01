@@ -26,7 +26,7 @@ public class DataSeeder implements CommandLineRunner {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
 
-    private static final int DAYS = 30;
+    private static final int DAYS = 120;
     private static final int[] MINUTE_OPTIONS = { 0, 15, 30, 45 };
     // Each slot: min and max hour (inclusive) for the random draw
     private static final int[][] TIME_SLOTS = {
